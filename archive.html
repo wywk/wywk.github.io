@@ -1,0 +1,21 @@
+---
+layout: default
+title: 归档
+---
+
+<h1 class="page-title">文章归档</h1>
+
+{% assign posts_by_year = site.posts | group_by_exp: 'post', 'post.date | date: "%Y"' %}
+{% for year_group in posts_by_year %}
+  <section class="archive-year">
+    <h2>{{ year_group.name }} 年 · {{ year_group.items.size }} 篇</h2>
+    <ul>
+      {% for post in year_group.items %}
+        <li>
+          <span class="archive-date">{{ post.date | date: '%m-%d' }}</span>
+          <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+        </li>
+      {% endfor %}
+    </ul>
+  </section>
+{% endfor %}

@@ -1,0 +1,15 @@
+title: wywk 的博客
+description: 记录、思考与分享
+lang: zh-CN
+author: wywk
+
+markdown: kramdown
+highlighter: rouge
+permalink: /:year/:month/:day/:title/
+
+# 每页显示的文章数量（仅分页时用到）
+excerpt_separator: <!--more-->
+
+exclude:
+  - README.md
+  - .gitignore
