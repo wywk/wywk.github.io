@@ -162,6 +162,10 @@ main { padding: 48px 24px 72px; min-height: calc(100vh - 200px); }
 .post-nav .prev, .post-nav .next { flex: 1; }
 .post-nav .next { text-align: right; }
 
+/* ===== 个人简介 ===== */
+.resume li { margin-bottom: 8px; }
+.resume li strong { color: var(--accent); }
+
 /* ===== 归档 ===== */
 .archive-year h2 {
   font-size: 1.2rem;
